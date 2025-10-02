@@ -43,11 +43,7 @@ const crazyDiff = function (n) {
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 const boundary = function (n) {
-  return (n >= 20 && n <= 100) || n === 4000;{
-    return true
-  } else {
-    return false
-  }
+  return (n >= 20 && n <= 100) || n === 4000;
 };
 
 /* ESERCIZIO 5
@@ -60,8 +56,9 @@ const boundary = function (n) {
 const epify = function (str) {
   if (str.startsWith("EPICODE")) {
     return str;
+  } else {
+    return "EPICODE " + str;
   }
-  return "EPICODE " + str;
 };
 
 /* ESERCIZIO 6
